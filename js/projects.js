@@ -10,8 +10,8 @@ export const projects = [
     theme:'amber',
     featured:true,
     status:'En desarrollo',
-    demoUrl:null,
-    repoUrl:null},
+    demoUrl:"https://pinko820.github.io/valerion-dex/",
+    repoUrl:"https://github.com/Pinko820/valerion-dex"},
   
   { id:'document-converter',
     name:'Document Converter',
@@ -34,6 +34,6 @@ export const projects = [
     theme:'teal',
     featured:true,
     status:'En desarrollo',
-    demoUrl:null,
-    repoUrl:null }
+    demoUrl:"https://pinko820.github.io/Genshin-Bitacory/",
+    repoUrl:"https://github.com/Pinko820/Genshin-Bitacory"}
 ];
